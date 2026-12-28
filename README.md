@@ -6,6 +6,8 @@ Senior Data Analyst and Power BI Developer in Jakarta. I build dashboards, data 
 
 ## Projects
 
+Each project is also written up as a short case study in my [portfolio on Notion](https://afiyahsm.notion.site/Afiyah-Shuhufam-Muthohharoh-R-44424e8e429580db8f15f586499c8a40).
+
 | Project | What it shows |
 |---|---|
 | [powerbi-sales-model](https://github.com/afiyahsm/powerbi-sales-model) | Star schema, guarded time intelligence, row-level security, measures checked outside Power BI |
@@ -16,4 +18,4 @@ Senior Data Analyst and Power BI Developer in Jakarta. I build dashboards, data 
 
 These projects use synthetic data. My work for clients and employers is confidential and is not published here.
 
-[LinkedIn](https://www.linkedin.com/in/afiyahsm)
+[Portfolio](https://afiyahsm.notion.site/Afiyah-Shuhufam-Muthohharoh-R-44424e8e429580db8f15f586499c8a40) | [LinkedIn](https://www.linkedin.com/in/afiyahsm) | [afiyahsm.com](https://afiyahsm.com)
