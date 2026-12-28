@@ -12,7 +12,7 @@ Each project is also written up as a short case study in my [portfolio on Notion
 
 [![Map of Indonesia with regions coloured by disaster ranking](images/public-safety-maps.jpg)](https://pusiknas.polri.go.id/peta_bencana)
 
-Four interactive Power BI maps on the public website of the National Crime Information Center (Pusiknas Bareskrim Polri), with boundaries I built for 36 regional, 511 district and 5,365 sector police units.
+Four interactive Power BI maps on the public website of the National Crime Information Center (Pusiknas Bareskrim Polri). For the crime map, I built boundaries for 36 regional, 511 district and 5,365 sector police units.
 
 **Live maps:** [Crime](https://pusiknas.polri.go.id/peta_kriminalitas) | [Violations](https://pusiknas.polri.go.id/peta_pelanggaran) | [Disturbances](https://pusiknas.polri.go.id/peta_gangguan) | [Disasters](https://pusiknas.polri.go.id/peta_bencana)
 
