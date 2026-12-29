@@ -18,6 +18,16 @@ Four interactive Power BI maps on the public website of the National Crime Infor
 
 [Read the case study](https://afiyahsm.notion.site/Public-Safety-Maps-44424e8e4295808aa3add55f7271ebd2). Base map: © OpenStreetMap contributors.
 
+### Public Safety Dashboards
+
+[![Four public dashboards: traffic accidents, traffic violations, disturbances and disasters](images/public-safety-dashboards.jpg)](https://pusiknas.polri.go.id/laka_lantas)
+
+Eight Power BI dashboards on the public website of the National Crime Information Center (Pusiknas Bareskrim Polri), open to anyone without an account. I built the data models, DAX measures and report pages.
+
+**Live dashboards:** [Crime](https://pusiknas.polri.go.id/data_kejahatan) | [Reported persons](https://pusiknas.polri.go.id/data_terlapor) | [Victims](https://pusiknas.polri.go.id/data_korban) | [Traffic accidents](https://pusiknas.polri.go.id/laka_lantas) | [Traffic violations](https://pusiknas.polri.go.id/langgar_lantas) | [Disturbances](https://pusiknas.polri.go.id/gangguan) | [Disasters](https://pusiknas.polri.go.id/bencana) | [Public order violations](https://pusiknas.polri.go.id/pelanggaran)
+
+[Read the case study](https://afiyahsm.notion.site/Public-Safety-Dashboards-44524e8e429580acb802d9c0b2cfcf4f). The labels are in Indonesian.
+
 ### Projects with open code
 
 | Project | What it shows |
@@ -28,6 +38,6 @@ Four interactive Power BI maps on the public website of the National Crime Infor
 | [excel-report-automation](https://github.com/afiyahsm/excel-report-automation) | Config-driven Excel reports that are published only when the data passes its checks |
 | [customer-record-matching](https://github.com/afiyahsm/customer-record-matching) | Finding duplicate people despite typos, with measured precision and recall |
 
-The maps show public totals per region only. The projects with open code use synthetic data, because my other work for clients and employers is confidential.
+The maps and dashboards are public pages with official statistics. The projects with open code use synthetic data, because my other work for clients and employers is confidential.
 
 [Portfolio](https://afiyahsm.notion.site/Afiyah-Shuhufam-Muthohharoh-R-44424e8e429580db8f15f586499c8a40) | [LinkedIn](https://www.linkedin.com/in/afiyahsm) | [afiyahsm.com](https://afiyahsm.com)
